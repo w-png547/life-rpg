@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Life RPG</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+</head>
+
+<body>
+    <div class="card">
+      <h1 id="characterName"></h1>
+      
+      <p>状态：半夜活跃生物 🌙</p>
+      
+      <p id="message">今日事件：你还在加载人生……</p>
+      
+      <div class="stat">
+        <div class="left">
+            <iconify-icon
+            icon="mdi:brain"
+            class="icon">
+            </iconify-icon>
+            <span>✦ 知识</span>
+        </div>
+
+        <span id="knowledge">0</span>
+
+      </div>
+
+      <div class="stat">
+        <div class="left">
+            <iconify-icon icon="mdi:heart-pulse" class="icon"></iconify-icon>
+            <span>✦ 体力</span>
+        </div>
+        <span id="stamina">0</span>
+      </div>
+
+      <div class="stat">
+        <div class="left">
+            <iconify-icon icon="mdi:emoticon-happy" class="icon"></iconify-icon>
+            <span>✦ 快乐</span>
+        </div>
+        <span id="happiness">0</span>
+      </div>
+
+      <div class="stat">
+        <div class="left">
+            <iconify-icon icon="mdi:account-group" class="icon"></iconify-icon>
+            <span>✦ 社交</span>
+        </div>
+        <span id="social">0</span>
+      </div>
+
+      <div class="stat">
+        <div class="left">
+            <iconify-icon icon="mdi:cash" class="icon"></iconify-icon>
+            <span>✦ 金币</span>
+        </div>
+        <span id="money">0</span>
+      </div>
+
+      <p id="level">Lv.1</p>
+      <p id="exp">EXP：0 / 10</p>
+
+      <input
+      id="customEvent"
+      type="text"
+      placeholder="输入你自己的事件，比如：洗澡、出门、做饭..." />
+
+      <button onclick="addCustomEvent()">
+        记录我的事件
+      </button>
+
+      <div class="mood-grid">
+        <button class="mood-btn selected" onclick="chooseMood(this)">🌙 微弱但还活着</button>
+        <button class="mood-btn" onclick="chooseMood(this)">🫧 漂浮中</button>
+        <button class="mood-btn" onclick="chooseMood(this)">🪫 电量不足</button>
+        <button class="mood-btn" onclick="chooseMood(this)">🧊 情绪冷藏</button>
+        <button class="mood-btn" onclick="chooseMood(this)">✨ 稍微有点光</button>
+      </div>
+
+
+      <h2>本月打卡</h2>
+
+      <div id="calendar" class="calendar"></div>
+
+
+      <h2>今日记录</h2>
+      <div id="eventList"></div>
+
+    </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
